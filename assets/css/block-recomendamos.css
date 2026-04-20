@@ -153,16 +153,21 @@
   font-weight: 700;
   line-height: 1.4;
   letter-spacing: .58px;
+  color: #fff;
 }
 
 .recomendamos-home__badge--top {
-  background: #FF5A5F;
-  color: #fff;
+  background: #FE9A00;
+  
 }
 
 .recomendamos-home__badge--suscriptores {
-  background: #7A5AF8;
-  color: #fff;
+  background: #4F39F6; 
+}
+
+.recomendamos-home__badge--nuevo {
+  background: #00C950;
+  
 }
 
 .recomendamos-home__price {
