@@ -1,0 +1,326 @@
+/* BLOQUE: HOY TE RECOMENDAMOS */
+.recomendamos-home {
+  padding: 96px 0 120px 0;
+  background: #fff;
+  overflow: hidden;
+  background-color: white;
+}
+
+.recomendamos-home__wrapper {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.recomendamos-home__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 32px;
+}
+
+.recomendamos-home__eyebrow {
+  font-family: "Lexend Deca", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #4F39F6;
+  letter-spacing: 1.36px;
+  display: block;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  font-weight: 600;
+    line-height: 1.7; /* 20.4px / 12px */
+}
+
+.recomendamos-home__titulo {
+  font-family: "Boldonse", sans-serif;
+  font-size: 36px;
+  line-height: 1.5;
+  margin: 0;
+  color: #111;
+  text-transform: uppercase;
+  margin-bottom: 28px;
+}
+
+.recomendamos-home__nav {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.recomendamos-home__nav--mobile {
+  display: none;
+}
+
+.recomendamos-home__arrow {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  padding: 0;
+
+  background: #F0F0F0;
+  color: #A4A4A4;
+
+}
+
+.recomendamos-home__arrow--prev {
+  
+}
+
+.recomendamos-home__arrow--next {
+  
+}
+
+.recomendamos-home__arrow:hover {  
+  background: #111;
+  color: #fff;
+}
+
+.recomendamos-home__arrow:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.recomendamos-home__slider {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;  
+  margin-top: 12px;
+    margin-bottom: 24px;
+}
+
+.recomendamos-home__slider::-webkit-scrollbar {
+  display: none;
+}
+
+.recomendamos-home__card {
+  flex: 0 0 300px;
+  width: 300px;
+  scroll-snap-align: start;
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.05); /* stroke 000000 5% inside 1 */
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.recomendamos-home__card:hover {
+  transform: translateY(-4px);
+  
+}
+
+.recomendamos-home__card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.recomendamos-home__media {
+  position: relative;
+  height: 200px;
+  background: #f0f0f0;
+}
+
+.recomendamos-home__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.recomendamos-home__badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 4px 12px;
+  border-radius: 100px;
+  font-family: "Lexend Deca", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: .58px;
+}
+
+.recomendamos-home__badge--top {
+  background: #FF5A5F;
+  color: #fff;
+}
+
+.recomendamos-home__badge--suscriptores {
+  background: #7A5AF8;
+  color: #fff;
+}
+
+.recomendamos-home__price {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(0,0,0,0.8);
+  color: #fff;
+  padding: 4px 12px;
+  border-radius: 100px;
+  font-family: "Lexend Deca", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.46;
+}
+
+.recomendamos-home__body {
+  padding: 16px;
+}
+
+.recomendamos-home__nombre-rating {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.recomendamos-home__nombre {
+  font-family: "Lexend Deca", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+  color: #111;
+  line-height: 1.3;
+}
+
+.recomendamos-home__rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-family: "Lexend Deca", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #111;
+  flex-shrink: 0;
+}
+
+.recomendamos-home__meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: "Lexend Deca", sans-serif;
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.recomendamos-home__ubicacion {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.recomendamos-home__ubicacion svg {
+  color: #999;
+  flex-shrink: 0;
+}
+
+.recomendamos-home__categoria{
+    color: #4F39F6;
+    font-weight: 500; /* Medium */
+}
+
+.recomendamos-home__categoria::before {
+  content: "•";
+  margin-right: 8px;
+  color: #ccc;
+}
+
+.recomendamos-home__promo {
+  background: #F5F3FF;
+  border-radius: 8px;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "Lexend Deca", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: #7A5AF8;
+  line-height: 1.6;
+}
+
+.recomendamos-home__promo-icon {
+
+}
+
+/* TABLET */
+@media (max-width: 1024px) {
+  .recomendamos-home__wrapper {
+    padding: 20px 0 56px 0;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .recomendamos-home {
+    padding: 20px 0 56px 0;
+  }
+  
+  .recomendamos-home__wrapper {
+    padding: 0 12px;
+  }
+
+  .recomendamos-home__top {
+    margin-bottom: 24px;
+  }
+
+  .recomendamos-home__eyebrow {    
+    font-size: 12px;
+    margin-bottom: 10px;
+  }
+  
+  .recomendamos-home__titulo {
+    font-size: 20px;
+    margin-bottom: 0px;
+  }
+  
+  .recomendamos-home__nav--desktop {
+    display: none;
+  }
+  
+  .recomendamos-home__nav--mobile {
+    display: flex;
+    margin-top: 24px;
+    justify-content: flex-start;
+  }
+
+  .recomendamos-home__slider {
+    
+    }
+  
+  .recomendamos-home__card {
+    flex: 0 0 280px;
+    width: 280px;
+  }
+  
+  .recomendamos-home__media {
+    height: 180px;
+  }
+}
+
+/* MOBILE SMALL */
+@media (max-width: 400px) {
+  .recomendamos-home__card {
+    flex: 0 0 260px;
+    width: 260px;
+  }
+}
+

@@ -1,0 +1,50 @@
+/**/
+/* FIXES SOLO PARA GUTENBERG */
+
+/* El editor mete todo en un wrapper que rompe anchos */
+.editor-styles-wrapper .recomendamos-home {
+  font-family: "Lexend Deca", sans-serif;
+}
+
+/* Gutenberg tiene su propio padding, reseteamos el wrapper */
+.editor-styles-wrapper .recomendamos-home__wrapper {
+  max-width: 100%;
+  padding: 0;
+}
+
+/* Que el slider se vea y funcione dentro del editor */
+.editor-styles-wrapper .recomendamos-home__slider {
+  padding-bottom: 20px;
+  margin-bottom: 0;
+}
+
+/* Mostrar scrollbar en editor para poder scrollear y testear */
+.editor-styles-wrapper .recomendamos-home__slider::-webkit-scrollbar {
+  display: block;
+  height: 8px;
+}
+
+.editor-styles-wrapper .recomendamos-home__slider::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.editor-styles-wrapper .recomendamos-home__slider::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+
+.editor-styles-wrapper .recomendamos-home__slider::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}
+
+/* Evitar que Gutenberg aplaste las cards */
+.editor-styles-wrapper .recomendamos-home__card {
+  flex: 0 0 300px;
+  width: 300px;
+}
+
+/* Que las flechas no se vean aplastadas en el editor */
+.editor-styles-wrapper .recomendamos-home__arrow {
+  min-width: 40px;
+}

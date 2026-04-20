@@ -141,5 +141,6 @@ add_action('save_post_planes', function($post_id) {
 });
 
 
-/** enqueue scripts for the hero block */
+/** enqueue scripts for the blocks */
 require_once get_template_directory() . '/inc/block-hero-enqueue.php';
+require_once get_template_directory() . '/inc/block-recomendamos-enqueue.php';
