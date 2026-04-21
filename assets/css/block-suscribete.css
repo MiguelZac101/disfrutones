@@ -1,0 +1,317 @@
+:root {
+  --gradient: linear-gradient(135deg, #4F39F6 0%, #FF2056 100%);
+  --gradient-button: linear-gradient(90deg, #6366F1 0%, #EC4899 100%);
+  --white: #FFFFFF;
+  --gray-50: #F9FAFB;
+  --gray-400: #9CA3AF;
+  --gray-600: #4B5563;
+  --gray-900: #111827;
+  --green: #10B981;
+  --blue: #3B82F6;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.subscribe-section {
+  background: var(--gradient);
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  align-items: center;
+  font-family: 'Inter', -apple-system, sans-serif;
+  color: var(--white);
+}
+
+.subscribe-container {
+  max-width: 1200px;
+  margin: 96px auto;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 480px;
+  gap: 48px;
+  align-items: center;
+}
+
+/* Columna izquierda */
+.eyebrow {
+
+    font-family: "Lexend Deca", sans-serif;
+    font-weight: 600;
+    font-size: 13.12px;
+    line-height: 19.7px;
+    color: var(--white);
+
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16.75px 7.69px 17px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 100px;
+  
+  box-shadow: inset 0 0 0 1px rgb(255, 255, 255, 0.25); /* stroke FFFFFF 25% inside 1 */
+  
+  backdrop-filter: blur(10px);
+}
+
+.title {
+    font-family: "Boldonse", sans-serif;
+    font-weight: 400;
+    font-size: 36px;  
+    line-height: 68.4px;
+    margin: 24px 0 16px;
+    letter-spacing: 1.44px;
+}
+
+.subtitle {
+    font-family: "Lexend Deca", sans-serif;
+    font-weight: 300;
+  font-size: 16.8px;
+  line-height: 28.6px;
+  opacity: 0.8;  
+  margin-bottom: 32px;
+  color: white;
+}
+
+.subtitle strong {
+  font-weight: 700;
+}
+
+.benefits-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 13.8px;
+  padding-left: 0px;
+}
+
+.benefits-list li {
+    font-family: "Lexend Deca", sans-serif;
+    font-weight: 300;
+    font-size: 14.4px;
+    line-height: 21.6px;
+    opacity: 0.9;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.check {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+/* Card derecha */
+.subscribe-card {
+  background: var(--white);
+  border-radius: 24px;
+  box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.25);
+
+  padding: 48px 32px 32px;
+  color: var(--gray-900);
+  
+}
+
+.card-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.card-eyebrow {
+    font-family: "Lexend Deca", sans-serif;
+    font-weight: 500;
+    font-size: 13.6px;
+    line-height: 20.4px;
+    color: #888888;
+    
+    margin-bottom: 7.39px;
+}
+
+.price {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 4px;
+}
+
+.amount {
+    font-family: 'lexend deca', sans-serif;
+    font-weight: 700;
+    font-size: 80px;  
+    line-height: 80px;
+    color: #111111;  
+}
+
+.currency {
+    font-family: 'lexend deca', sans-serif;
+    font-weight: 700;
+    font-size: 19.2px;
+    line-height: 28.8px;
+    color: #111111;  
+    margin-top: 23px;
+    margin-left: -6px;
+}
+
+.period {
+    font-family: 'lexend deca', sans-serif;
+    font-weight: 400;
+    font-size: 12.8px;
+    line-height: 19.2px;
+    color: #888888;
+    display: block;  
+}
+
+.card-subtitle {
+    font-family: 'lexend deca', sans-serif;
+    font-weight: 400;
+    font-size: 12.8px;
+    line-height: 19.2px;
+    color: #AAAAAA;  
+    margin-top: 7px;
+    margin-bottom: 31px;
+}
+
+.features-table {
+	list-style: none;
+	margin-bottom: 32px;
+	padding-left: 0px;
+}
+
+
+.features-table li {
+  display: grid;
+  grid-template-columns: 1fr 64px 64px;
+  gap: 24px;
+  padding: 16px 0;
+  border-bottom: 1px solid #F3F4F6;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.features-table li:last-child {
+
+}
+
+.feature-name {
+    font-family: 'lexend deca', sans-serif;
+    font-weight: 400;
+    font-size: 13.6px;
+    line-height: 20.4px;
+    color: #555555;
+}
+
+.feature-check {
+  text-align: center;
+  font-weight: 600;
+  color: var(--blue);
+}
+
+.feature-check:first-of-type {
+  color: var(--green);
+}
+
+.features-table li .feature-check:contains('—') {
+  color: var(--gray-400);
+}
+
+.cta-button {
+
+    background: linear-gradient(135deg, #4F39F6 0%, #FF2056 100%);
+    filter: drop-shadow(0 10px 25px rgba(0, 0, 0, 0.3));
+    font-family: 'lexend deca', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 24px;
+
+  display: block;
+  width: 100%;
+  padding: 16px 110px;  
+  color: var(--white);
+  text-align: center;
+  text-decoration: none;
+  border-radius: 100px;  
+  
+  transition: transform 0.2s, box-shadow 0.2s;
+
+    margin-bottom: 12px;
+}
+
+.card-footer {
+    font-family: 'lexend deca', sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 18px;
+    color: #AAAAAA;
+
+    text-align: center;
+    margin: 0px;
+}
+
+/* Vista móvil */
+@media (max-width: 968px) {
+  .subscribe-container {
+    grid-template-columns: 1fr;
+    gap: 37px;
+    margin: 0px;
+    padding: 58px 16px 86px;
+  }
+
+  .title {
+    margin: 12px 0px 0px;    
+    font-size: 32px;        
+    line-height: 68.4px;    
+    letter-spacing: 1.44px;
+  }
+
+  .subtitle {   
+    font-size: 15px;
+    margin-bottom: 17px;
+    }
+
+  .subscribe-card {
+    padding: 32px 24px;
+  }
+
+  .amount {
+    font-size: 56px;
+  }
+
+  .currency {
+    font-size: 24px;
+  }
+
+  .subscribe-content{
+    text-align: center;
+  }
+
+  .benefits-list {
+    gap: 24px;
+
+    }
+
+    .benefits-list li {    
+        font-weight: 400;
+        font-size: 14px;
+    }
+
+    .features-table li { 
+        gap: 0px;
+    }
+
+    .cta-button {
+        padding: 16px 50px;   
+    }
+
+    
+}
