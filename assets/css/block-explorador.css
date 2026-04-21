@@ -1,0 +1,473 @@
+.wp-block-lazyblock-explorador{
+    background-color: #F9FAFB;
+}
+
+.explorador-planes {
+  max-width: 1280px;
+  margin: 0 auto; 
+  padding: 96px 0px; 
+}
+
+.explorador-planes__eyebrow {
+  font-family: "Lexend Deca", sans-serif;  
+  font-size: 14px;
+  font-weight: 600;
+  color: #FF2056;
+  letter-spacing: 1.36px;
+  margin: 0px;
+  text-transform: uppercase;
+  line-height: 1.45;
+}
+
+.explorador-planes__title {
+  font-family: "Boldonse", sans-serif;
+  font-weight: 400; /* Regular */
+  font-style: normal;
+
+  font-size: 36px;  
+  line-height: 1.5;
+  letter-spacing: 1.12px;
+
+  margin-bottom: 32px;
+}
+
+.explorador-planes__mobile-bar {
+  display: none;
+}
+
+.explorador-planes__toggle {
+  display: none;
+}
+
+.explorador-planes__filtros {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.filtro-fila {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.filtro-grupo {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 8px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  padding-bottom: 0px;
+}
+
+.filtro-grupo::-webkit-scrollbar {
+  display: none;
+}
+
+.filtro-grupo--precio {
+
+}
+
+.filtro-grupo--precio--mobile {
+  display: none;
+}
+
+.filtro-grupo--precio--desktop {
+  display: block;
+}
+
+.filtro-btn {
+	font-family: "Lexend Deca", sans-serif;
+	font-size: 13px;
+	font-weight: 500;
+	padding: 8px 16px;
+	border: none;
+	border-radius: 100px;
+	background: #fff;
+	cursor: pointer;
+	transition: all 0.2s;
+	white-space: nowrap;
+	flex-shrink: 0;
+	
+    box-shadow: inset 0 0 0 1px #E0E0E0; /* stroke E0E0E0 100% inside 1 */
+}
+
+.filtro-btn.is-active,
+.filtro-btn:hover {
+  background: #000;
+  color: #fff;
+  box-shadow: none;
+}
+
+.filtro-grupo--precio .filtro-btn.is-active,
+.filtro-grupo--precio .filtro-btn:hover {
+  background: #FE9A00;
+  color: #fff;
+  border-color: #FE9A00;
+  box-shadow: none;
+}
+
+.filtro-grupo--categoria .filtro-btn.is-active,
+.filtro-grupo--categoria .filtro-btn:hover {
+  background: #4F39F6;
+  color: #fff;
+  border-color: #4F39F6;
+  box-shadow: none;
+}
+
+
+.explorador-planes__count {
+  font-family: "Lexend Deca", sans-serif;
+  font-size: 14px;
+  color: #666;
+  margin: 0 0 15px;
+  line-height: 20.4px;
+}
+
+.explorador-planes__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.explorador-planes__lista {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-height: 700px;
+  overflow-y: auto;
+  padding-right: 17px;
+  height: 100%;
+}
+
+.explorador-planes__lista::-webkit-scrollbar {
+  width: 6px;
+}
+
+.explorador-planes__lista::-webkit-scrollbar-track {
+  background: #F5F5F5;
+  border-radius: 3px;
+}
+
+.explorador-planes__lista::-webkit-scrollbar-thumb {
+  background: #CCC;
+  border-radius: 3px;
+}
+
+.plan-item {
+  display: grid;  
+  grid-template-columns: 88px 1fr auto;
+  gap: 16px;
+  padding: 12px;
+  background: #fff;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.05);/* stroke 000000 5% inside 1 */              
+
+}
+
+.plan-item:hover,
+.plan-item.is-active {
+  border-color: #7B5AFF;
+  background: #F0EEFF;
+  box-shadow: inset 0 0 0 1px #4F39F6; /* stroke 4F39F6 100% inside 1 */
+}
+
+.plan-item__img img {
+  width: 88px;
+  height: 88px;
+  object-fit: cover;
+  border-radius: 14px;
+  display: block;
+}
+
+.plan-item__titulo {
+  font-family: "Lexend Deca", sans-serif;
+  font-size: 15.2px;
+  font-weight: 700;
+  margin: 0 0 2.8px;
+  line-height: 22.8px;
+  color: #000;
+}
+
+.plan-item__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 12px;
+  line-height: 18px;
+  color: #666;
+  margin-bottom: 6px;
+  font-family: "Lexend Deca", sans-serif;
+  font-weight: 500;
+  align-items: center;
+}
+
+.plan-item__ciudad {
+  display: flex;
+  align-items: center;
+  gap: 4px;  
+  font-size: 12px;
+  line-height: 18px;
+  color: #888888;
+}
+
+.plan-item__cat{
+  color: #4F39F6;
+}
+
+.plan-item__precio {
+  font-weight: 700;
+  color: #888888;
+}
+
+.plan-item__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tag {
+  font-size: 12px;
+  padding: 1px 12px 3px 8px;
+  border-radius: 100px;
+  font-weight: 600;
+  line-height: 17.3px;
+  font-family: "Lexend Deca", sans-serif;
+}
+
+.tag--beneficio {
+  background: #F0FAF4;
+  color: #00C950;
+  height: 21px;
+}
+
+.tag--suscriptores {
+  background: #4F39F6;
+  color: white;
+  padding: 2px 7px 1px 8px;
+  font-family: "Lexend Deca", sans-serif;
+  font-weight: 700;
+  font-size: 10.72px;
+}
+
+.plan-item__rating {
+  font-family: "Lexend Deca", sans-serif;
+  font-weight: 600;
+  font-size: 12.48px;
+  line-height: 18.7px;
+  color: #0A0A0A;
+
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  
+  align-self: start;
+  
+}
+
+.explorador-planes__mapa {
+  position: sticky;
+  top: 20px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #E8F4F8;
+  height: 700px;
+}
+
+.explorador-planes__mapa img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* MÓVIL */
+@media (max-width: 1024px) {
+  .explorador-planes {
+    padding: 27px 16px 65px;
+  }
+
+  .explorador-planes__eyebrow {
+    font-size: 12px;
+    margin-bottom: 0px;
+    line-height: 1.7;
+  }
+
+  .explorador-planes__title {
+    font-size: 20px;  
+    line-height: 2.8;
+    letter-spacing: 0px;        
+    margin-bottom: 8px;
+    margin-top: -10px;
+  }
+
+  /* Barra Filtrar + Toggle */
+  .explorador-planes__mobile-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .filtrar-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 100px;
+    padding: 6px 12px;
+    font-size: 10px;
+    font-weight: 500;
+    font-family: "Lexend Deca", sans-serif;
+    cursor: pointer;
+    
+    width: 91px;
+    height: 30px;
+  }
+
+  .filtrar-btn.is-open svg:last-child {
+    transform: rotate(180deg);
+  }
+
+  .explorador-planes__toggle {
+    display: flex;    
+    gap: 0px;
+  }
+
+  .toggle-btn {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	border: none;
+	padding: 6px 12px;
+	font-size: 10px;
+	font-weight: 500;
+	font-family: "Lexend Deca", sans-serif;
+	cursor: pointer;
+
+    width: 70px;
+    height: 30px;
+}
+.toggle-btn.explorador-planes__toggle_izquierda {
+    border-radius: 100px 0 0 100px;
+    background: #000;
+    color: #fff;
+  }
+  .toggle-btn.explorador-planes__toggle_derecha {
+	border-radius: 0 100px 100px 0;
+	background: white;
+	color: black;
+	box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.05);
+}
+
+
+.explorador-planes__count {
+  margin: 0 0 4px;
+  font-size: 12px;
+  color: #888888;
+}
+
+.explorador-planes__lista { 
+  padding-right: 0px; 
+}
+
+  /* Filtros con scroll horizontal */
+  .explorador-planes__filtros {
+    gap: 12px;
+    margin-bottom: 35px;
+  }
+
+  .filtro-fila {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .filtro-grupo {
+    gap: 4px;
+    margin-bottom: 0px;
+  }
+
+  .filtro-grupo--precio {
+    border-left: none;
+    padding-left: 0;
+  }
+
+  .filtro-grupo--precio--mobile {
+  display: block;
+}
+
+.filtro-grupo--precio--desktop {
+  display: none;
+}
+
+  .filtro-btn {
+    background: #F5F5F5;
+    color: #000;
+    border: none;
+    border-radius: 100px;
+    padding: 6px 12px;
+    font-size: 10px;
+
+    background-color: white;
+    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.05);
+
+    font-family: "Lexend Deca", sans-serif;
+    font-weight: 500;
+    line-height: 1.7;
+  }
+
+  /* Colores por grupo como en la imagen */
+  .filtro-grupo--ciudad .filtro-btn.is-active {
+    background: #000;
+    color: #fff;
+  }
+
+  .filtro-grupo--categoria .filtro-btn.is-active {
+    background: #7B5AFF;
+    color: #fff;
+  }
+
+  .filtro-grupo--precio .filtro-btn.is-active {
+    background: #FFA000;
+    color: #fff;
+  }
+
+  /* Grid se oculta en móvil, solo lista o mapa */
+  .explorador-planes__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .explorador-planes__mapa {
+    display: none;
+  }
+
+  .plan-item {    
+    gap: 16px;
+    padding: 12px;
+  }
+
+  .plan-item__img img {
+    width: 88px;
+    height: 88px;
+  }
+
+ 
+
+  .plan-item__titulo {
+  color: #111111;
+}
+
+  .plan-item__rating {
+    display: none;    
+  }
+
+}
