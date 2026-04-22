@@ -1,0 +1,155 @@
+.disfrutar-cta {
+    background: #111111;
+    padding: 143px 16px 136px;
+    text-align: center;
+    color: #fff;
+    
+    font-family: "Lexend Deca", sans-serif;
+}
+
+.disfrutar-cta__container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.disfrutar-cta__icon {    
+    margin-bottom: 10px;    
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.disfrutar-cta__title {
+    font-family: "Boldonse", sans-serif;
+    font-weight: 400;
+    font-size: 48px;    
+    line-height: 91.2px;
+    letter-spacing: 1.92px;    
+    text-transform: uppercase;
+    margin-bottom: 0px;
+}
+
+.disfrutar-cta__title span{
+    display: block;
+}
+
+.gradient-text {
+    background: linear-gradient(135deg, #4F39F6 0%, #FF2056 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.disfrutar-cta__desc {
+    font-weight: 300;
+    font-size: 16.8px;
+    line-height: 28.6px;
+    color: rgba(255,255,255,0.6);
+    max-width: 512px;
+    margin: 0 auto 40px;    
+}
+
+.disfrutar-cta__buttons {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    margin-bottom: 48px;
+    flex-wrap: wrap;
+}
+
+.btn_disfrutar {
+    padding: 16px 40px;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 24px;
+    border-radius: 100px;    
+    
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.btn--white {
+    background: #fff;
+    color: #111111;
+    box-shadow: 0 8px 20px rgba(255,255,255,0.2);
+}
+
+.btn--gradient {
+    background: linear-gradient(135deg, #4F39F6 0%, #FF2056 100%);
+    color: #fff;
+    box-shadow: 0 4px 20px rgba(79, 57, 246, 0.4);    
+}
+
+.disfrutar-cta__stats {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 160px;
+}
+
+.stat__number {
+    font-weight: 700;
+    font-size: 35.2px;    
+    line-height: 52.8px;
+    letter-spacing: 0.7px;
+}
+
+.stat__label {
+    font-weight: 400;
+    font-size: 12.8px;
+    line-height: 19.2px;
+    color: rgba(255,255,255,0.5);
+    text-transform: none;
+}
+
+/* MÓVIL */
+@media (max-width: 768px) {
+    .disfrutar-cta {
+        padding: 60px 16px;
+    }
+    
+    .disfrutar-cta__title {
+        font-size: 32px;
+        line-height: 57.2px;
+        margin-bottom: 40px;
+    }
+    
+    .disfrutar-cta__desc {
+        font-size: 16px;
+        margin-bottom: 32px;
+    }
+    
+    .disfrutar-cta__buttons {
+        flex-direction: column;
+        margin-bottom: 32px;
+        align-items: center;
+    }
+    
+    .btn_disfrutar {
+        width: 100%;
+        max-width: 280px;
+    }
+    
+    .disfrutar-cta__stats {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .stat{
+        width: 100%;
+    }
+    
+    .stat__number {
+        font-size: 36px;
+    }
+}
