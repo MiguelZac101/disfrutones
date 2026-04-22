@@ -264,7 +264,7 @@
     grid-template-columns: 1fr;
     gap: 37px;
     margin: 0px;
-    padding: 58px 16px 86px;
+    padding: 58px 0px 86px;
   }
 
   .title {
@@ -303,6 +303,7 @@
     .benefits-list li {    
         font-weight: 400;
         font-size: 14px;
+        text-align: left;
     }
 
     .features-table li { 

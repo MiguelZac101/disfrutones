@@ -28,7 +28,7 @@
   color: #4F39F6;
   letter-spacing: 1.36px;
   display: block;
-  margin-bottom: 4px;
+  margin-bottom: 0px;
   text-transform: uppercase;
   font-weight: 600;
     line-height: 1.7; /* 20.4px / 12px */
@@ -289,7 +289,7 @@
 
   .recomendamos-home__eyebrow {    
     font-size: 12px;
-    margin-bottom: 10px;
+    margin-bottom: 0px;
   }
   
   .recomendamos-home__titulo {
