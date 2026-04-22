@@ -13,16 +13,18 @@ function disfrutones_scripts() {
         null
     );
 
+    // Carga tu style.css
+    wp_enqueue_style('style', get_stylesheet_uri());
+
     // Botones globales
     wp_enqueue_style(
         'buttons-css',
         get_template_directory_uri(). '/assets/css/buttons.css',
-        [],
+        ['style'],
         '1.0.0'
     );
 
-    // Carga tu style.css
-    wp_enqueue_style('style', get_stylesheet_uri(),['buttons-css']);
+    
 }
 
 add_action('wp_enqueue_scripts', 'disfrutones_scripts');

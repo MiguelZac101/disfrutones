@@ -1,10 +1,16 @@
+<?php
+$eyebrow = $attributes['eyebrow'] ?? 'HOLA DISFRUTÓN';
+$titulo = $attributes['titulo'] ?? 'HOLA DISFRUTÓN';
+$cantidad = $attributes['cantidad'] ?? '6';
+?>
+
 <section class="recomendamos-home">
   <div class="recomendamos-home__wrapper">
     
     <div class="recomendamos-home__top">
       <div class="recomendamos-home__titulos">
-        <span class="recomendamos-home__eyebrow">HOLA DISFRUTÓN</span>
-        <h2 class="recomendamos-home__titulo">HOY TE RECOMENDAMOS</h2>
+        <span class="recomendamos-home__eyebrow"><?php echo esc_html($eyebrow); ?></span>
+        <h2 class="recomendamos-home__titulo"><?php echo esc_html($titulo); ?></h2>
       </div>
 
       <!-- Nav Desktop -->
@@ -23,7 +29,7 @@
         <?php 
     $args = [
       'post_type' => 'planes',
-      'posts_per_page' => 3, // cuántos mostrar
+      'posts_per_page' => $cantidad, // cuántos mostrar
       'orderby' => 'menu_order', // o 'date'
       'order' => 'ASC',
 
