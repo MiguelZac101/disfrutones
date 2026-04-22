@@ -48,3 +48,4 @@ require_once get_template_directory() . '/inc/block-recomendamos-enqueue.php';
 require_once get_template_directory() . '/inc/block-explorador-enqueue.php';
 require_once get_template_directory() . '/inc/block-suscribete-enqueue.php';
 require_once get_template_directory() . '/inc/block-disfrutar-enqueue.php';
+require_once get_template_directory() . '/inc/block-elegir-enqueue.php';
