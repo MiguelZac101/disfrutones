@@ -7,13 +7,13 @@ A custom WordPress theme built from scratch, designed with a clean and modern ae
 ## 📸 Screenshots
 
 ### Vista principal
-<img src="./screenshots/desktop.webp" width="800" alt="Main" />
+<img src="./screenshots/desktop.webp" alt="Main" />
 
 ### Vista Mobile
 <img src="./screenshots/mobile.webp" width="300" alt="Mobile" />
 
 ### Edit Block Recomendados
-<img src="./screenshots/block-recomendados.webp" width="300" alt="edit block recomendados" />
+<img src="./screenshots/block-recomendados.webp" alt="edit block recomendados" />
 
 ---
 
