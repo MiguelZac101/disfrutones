@@ -12,6 +12,9 @@ A custom WordPress theme built from scratch, designed with a clean and modern ae
 ### Vista Mobile
 <img src="./screenshots/mobile.webp" width="300" alt="Mobile" />
 
+### Edit Block Recomendados
+<img src="./screenshots/block-recomendados.webp" width="300" alt="edit block recomendados" />
+
 ---
 
 ## ✨ Features
