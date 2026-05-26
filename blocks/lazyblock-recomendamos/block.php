@@ -71,8 +71,8 @@ $cantidad = $attributes['cantidad'] ?? '6';
         if ($categoria && !is_wp_error($categoria)) :
             $categoria_nombre = $categoria[0]->name; // solo la primera    
         endif;
-    
-    ?>      
+        
+       ?> 
 
       <article class="recomendamos-home__card">
         <a href="#" class="recomendamos-home__card-link">

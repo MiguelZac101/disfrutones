@@ -471,3 +471,104 @@
   }
 
 }
+
+/** popup map */
+
+.explorador-planes__mapa {
+    width: 100%;
+    min-height: 600px; /* sin esto se ve 0px de alto */
+}
+
+
+@media (max-width: 1024px) {
+   .explorador-planes__mapa {
+        height: 400px;
+    }
+}
+
+
+/* Resetea el popup de Leaflet */
+.custom-popup.leaflet-popup-content-wrapper {
+    padding: 0;
+    border-radius: 12px;
+    border: 2px solid #4F46E5;
+    box-shadow: 0 4px 14px rgba(79, 70, 229, 0.25);
+    width: 260px; /* Forzamos el ancho aquí */
+}
+
+.custom-popup.leaflet-popup-content {
+    margin: 0;
+    width: auto !important; /* !important gana al inline de Leaflet */
+    min-width: 260px;
+}
+
+.custom-popup.leaflet-popup-tip {
+    background: #4F46E5;
+}
+
+.custom-popup.leaflet-popup-tip {
+    background: #4F46E5;
+}
+.custom-popup.leaflet-popup-close-button {
+    color: #4F46E5!important;
+    top: 8px;
+    right: 8px;
+}
+
+/* Card interna */
+.popup-card {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    position: relative;
+    width: 211px;    
+}
+.popup-img img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px 10px 0 0;
+}
+.popup-body {
+    padding: 12px 14px 14px;
+}
+.popup-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #111827;
+    margin: 0 0 8px 0;
+}
+.popup-beneficio {
+    font-size: 14px;
+    color: #4F46E5;
+    font-weight: 500;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.popup-meta {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: #6B7280;
+    gap: 6px;
+}
+.popup-rating {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: #111827;
+    font-weight: 500;
+}
+.popup-sep {
+    color: #D1D5DB;
+}
+.popup-link {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+.leaflet-popup-content{
+  margin: 0px !important;
+}
